@@ -3,7 +3,7 @@ name: hermes-clash-node-deploy
 description: 使用 Hermes Agent 部署 Clash/Mihomo 节点到 Linux 服务器
 ---
 
-# Hermes 部署到服务器创建 Clash 节点
+# Hermes 部署 VPN - 服务器创建 Clash 节点
 
 ## 公开版 - 去除了所有个人信息，可直接使用
 
